@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-04T08:12:57.995175+00:00",
-  "ongoing_count": 2,
-  "incoming_count": 2,
+  "generated": "2026-12-04T17:04:53.054935+00:00",
+  "ongoing_count": 3,
+  "incoming_count": 1,
   "ongoing": [
     {
       "name": "The Food Critic - Year 6",
@@ -9,6 +9,13 @@
       "end": "2026-12-06T12:00:00Z",
       "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman/the-food-critic.jpg",
       "url": "https://www.hitmaps.com/games/hitman/bangkok/club-27"
+    },
+    {
+      "name": "The Sensation - Year 6",
+      "begin": "2026-12-04T12:00:00Z",
+      "end": "2026-12-13T12:00:00Z",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman/the-sensation.jpg",
+      "url": "https://www.hitmaps.com/games/hitman/paris/the-showstopper"
     },
     {
       "name": "The Mutiny",
@@ -19,13 +26,6 @@
     }
   ],
   "incoming": [
-    {
-      "name": "The Sensation - Year 6",
-      "begin": "2026-12-04T12:00:00Z",
-      "end": "2026-12-13T12:00:00Z",
-      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman/the-sensation.jpg",
-      "url": "https://www.hitmaps.com/games/hitman/paris/the-showstopper"
-    },
     {
       "name": "The Serial Killer - Year 6",
       "begin": "2026-12-11T12:00:00Z",
