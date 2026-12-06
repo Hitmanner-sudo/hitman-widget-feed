@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T11:55:35.902237+00:00",
-  "count": 9,
+  "generated": "2026-12-06T20:07:22.877880+00:00",
+  "count": 8,
   "roadmaps": [
     {
       "title": "HITMAN - Season of Bawma",
@@ -39,17 +39,6 @@
       "url": "https://ioi.dk/hitman/roadmaps/2026/season-of-bawma",
       "source": "hitmaps",
       "hitmaps_url": "https://www.hitmaps.com/games/hitman2/ambrose-island/shadows-in-the-water"
-    },
-    {
-      "title": "The Food Critic - Year 6",
-      "kind": "Elusive Target",
-      "section": "Returning Elusive Targets",
-      "start": "2026-11-27",
-      "end": "2026-12-06",
-      "image": "https://cms.ioi.dk/media/kkxh5fsq/website_blogpost_1920_02.jpg?quality=78&hmac=eb3d1d2d0e4262d1652cfbb5749f98e37f8b3e2343ee23d66941d1a1f1071eb9",
-      "url": "https://ioi.dk/hitman/roadmaps/2026/season-of-bawma",
-      "source": "hitmaps",
-      "hitmaps_url": "https://www.hitmaps.com/games/hitman/bangkok/club-27"
     },
     {
       "title": "The Sensation - Year 6",
