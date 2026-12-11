@@ -1,7 +1,21 @@
 {
-  "generated": "2026-12-10T10:15:07.665355+00:00",
+  "generated": "2026-12-11T03:37:22.676663+00:00",
   "count": 10,
   "items": [
+    {
+      "game": "HITMAN",
+      "type": "News",
+      "title": "Giancarlo Esposito joins HITMAN WOA in February",
+      "image": "",
+      "url": "https://ioi.dk/hitman/news/2026/giancarlo-esposito-joins-hitman-woa-in-february"
+    },
+    {
+      "game": "HITMAN",
+      "type": "News",
+      "title": "HITMAN IOI Access Announcements",
+      "image": "https://cms.ioi.dk/media/crsjanib/88millionagents.png?quality=78&hmac=83158b79e8e4e94300647b460285107e37b4003423d24a6d611d8da69b32c2d7",
+      "url": "https://ioi.dk/hitman/news/2026/hitman-ioi-access-announcements"
+    },
     {
       "game": "HITMAN",
       "type": "News",
@@ -57,20 +71,6 @@
       "title": "Game Update | 3.280",
       "image": "https://cms.ioi.dk/media/nkjnrdf1/game_update_1920x1080.jpg?quality=78&hmac=2c20b75e95781e4c3b45f887e79eff1b7a47cd613de498f81ae6896ceeb079a1",
       "url": "https://ioi.dk/hitman/patch-notes/2026/game-update-3-280"
-    },
-    {
-      "game": "HITMAN",
-      "type": "Roadmap",
-      "title": "HITMAN - Season of The Herbalist",
-      "image": "https://cms.ioi.dk/media/ftfjhiwi/hwoa_season_of_the_herbalist_roadmap_w-legals.jpg?width=1200&quality=78&hmac=940e0bd49436ab8d7f537668d457d0141526d767fd3cce52bcd136b58383266c",
-      "url": "https://ioi.dk/hitman/roadmaps/2026/season-of-the-herbalist"
-    },
-    {
-      "game": "HITMAN",
-      "type": "News",
-      "title": "Snoop Dogg joins the World of Assassination",
-      "image": "https://cms.ioi.dk/media/ifmljm4f/herbalist_screenshot.jpg?quality=78&hmac=c4f36fba20ca9870c4adcd22d16163e1f4dc32ec79efa8bb92f9a413d6851fc2",
-      "url": "https://ioi.dk/hitman/news/2026/snoop-dogg-joins-the-world-of-assassination"
     }
   ]
 }
