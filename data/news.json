@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-11T03:37:22.676663+00:00",
+  "generated": "2026-12-11T20:07:16.044094+00:00",
   "count": 10,
   "items": [
+    {
+      "game": "HITMAN",
+      "type": "Patch Notes",
+      "title": "Game Update | 3.300.1",
+      "image": "https://cms.ioi.dk/media/nkjnrdf1/game_update_1920x1080.jpg?quality=78&hmac=2c20b75e95781e4c3b45f887e79eff1b7a47cd613de498f81ae6896ceeb079a1",
+      "url": "https://ioi.dk/hitman/patch-notes/2026/game-update-3-300-1"
+    },
     {
       "game": "HITMAN",
       "type": "News",
@@ -64,13 +71,6 @@
       "title": "Jacksepticeye joins HITMAN WOA as The Host",
       "image": "https://cms.ioi.dk/media/tb2f2tlq/05_alt_card.jpg?quality=78&hmac=96b2ea5739993848b6564118ded475c2780142b4a70d67a755d8d257b3511bd9",
       "url": "https://ioi.dk/hitman/news/2026/jacksepticeye-joins-hitman-woa-as-the-host"
-    },
-    {
-      "game": "HITMAN",
-      "type": "Patch Notes",
-      "title": "Game Update | 3.280",
-      "image": "https://cms.ioi.dk/media/nkjnrdf1/game_update_1920x1080.jpg?quality=78&hmac=2c20b75e95781e4c3b45f887e79eff1b7a47cd613de498f81ae6896ceeb079a1",
-      "url": "https://ioi.dk/hitman/patch-notes/2026/game-update-3-280"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-11T03:37:19.260585+00:00",
-  "ongoing_count": 2,
-  "incoming_count": 1,
+  "generated": "2026-12-11T20:07:09.874546+00:00",
+  "ongoing_count": 3,
+  "incoming_count": 0,
   "ongoing": [
     {
       "name": "The Sensation - Year 6",
@@ -11,6 +11,13 @@
       "url": "https://www.hitmaps.com/games/hitman/paris/the-showstopper"
     },
     {
+      "name": "The Serial Killer - Year 6",
+      "begin": "2026-12-11T12:00:00Z",
+      "end": "2026-12-20T12:00:00Z",
+      "image": "https://media.hitmaps.com/img/hitman2/actors/elusive-targets/the-serial-killer.jpg",
+      "url": "https://www.hitmaps.com/games/hitman2/whittleton-creek/another-life"
+    },
+    {
       "name": "The Mutiny",
       "begin": "2026-11-26T12:00:00Z",
       "end": "2026-12-24T12:00:00Z",
@@ -18,14 +25,6 @@
       "url": "https://www.hitmaps.com/games/hitman2/ambrose-island/shadows-in-the-water"
     }
   ],
-  "incoming": [
-    {
-      "name": "The Serial Killer - Year 6",
-      "begin": "2026-12-11T12:00:00Z",
-      "end": "2026-12-20T12:00:00Z",
-      "image": "https://media.hitmaps.com/img/hitman2/actors/elusive-targets/the-serial-killer.jpg",
-      "url": "https://www.hitmaps.com/games/hitman2/whittleton-creek/another-life"
-    }
-  ],
+  "incoming": [],
   "attribution": "Data via HITMAPS (hitmaps.com)"
 }
