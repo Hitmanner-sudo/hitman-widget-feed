@@ -1,15 +1,8 @@
 {
-  "generated": "2026-12-13T02:13:43.606478+00:00",
-  "ongoing_count": 3,
+  "generated": "2026-12-13T16:10:12.979304+00:00",
+  "ongoing_count": 2,
   "incoming_count": 0,
   "ongoing": [
-    {
-      "name": "The Sensation - Year 6",
-      "begin": "2026-12-04T12:00:00Z",
-      "end": "2026-12-13T12:00:00Z",
-      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman/the-sensation.jpg",
-      "url": "https://www.hitmaps.com/games/hitman/paris/the-showstopper"
-    },
     {
       "name": "The Serial Killer - Year 6",
       "begin": "2026-12-11T12:00:00Z",
