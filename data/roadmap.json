@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T16:10:16.769626+00:00",
+  "generated": "2026-12-14T06:27:35.135728+00:00",
   "count": 6,
   "roadmaps": [
     {
@@ -31,6 +31,15 @@
       "hitmaps_url": "https://www.hitmaps.com/games/hitman2/ambrose-island/shadows-in-the-water"
     },
     {
+      "title": "The Sensation",
+      "kind": "Elusive Target",
+      "section": "Returning Elusive Targets",
+      "start": "2026-12-04",
+      "end": "2026-12-13",
+      "image": "https://cms.ioi.dk/media/vymjzzjp/website_blogpost_1920_03.jpg?quality=78&hmac=90c40974a6b7651a0a708b4b4cb2ca90af80439519ca5b6eb50d4dd47a971866",
+      "url": "https://ioi.dk/hitman/roadmaps/2026/season-of-bawma"
+    },
+    {
       "title": "The Serial Killer - Year 6",
       "kind": "Elusive Target",
       "section": "Returning Elusive Targets",
@@ -40,15 +49,6 @@
       "url": "https://ioi.dk/hitman/roadmaps/2026/season-of-bawma",
       "source": "hitmaps",
       "hitmaps_url": "https://www.hitmaps.com/games/hitman2/whittleton-creek/another-life"
-    },
-    {
-      "title": "Purple Streak Galore",
-      "kind": "Twitch Drop",
-      "section": "Twitch Drops",
-      "start": "2026-12-14",
-      "end": "2027-02-28",
-      "image": "https://cms.ioi.dk/media/c32pjwni/website_blogpost_1920_10-1.jpg?quality=78&hmac=fcd1cba14121be81043661802327fe24d23729c8dbd419bd248758c086e96338",
-      "url": "https://ioi.dk/hitman/roadmaps/2026/season-of-bawma"
     },
     {
       "title": "Arti’s Dead of Winter",
