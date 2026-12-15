@@ -1,18 +1,45 @@
 {
-  "generated": "2026-12-14T06:27:32.660194+00:00",
+  "generated": "2026-12-15T02:31:42.546260+00:00",
   "items": [
     {
       "game": "HITMAN World of Assassination",
       "slug": "hitman-world-of-assassination",
-      "campaign_image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/ace34dee-7cc6-40dd-a6e2-08a6e77f9d39.png",
+      "campaign_image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/8c8e9ac8-dc76-41d8-b5e8-3b8ffedc47ae.png",
       "account_link_url": "https://account.ioi.dk/",
-      "soonest_end_iso": null,
-      "end_human": null,
-      "campaign_count": 0,
+      "soonest_end_iso": "2026-12-20T12:59:59.999000+00:00",
+      "end_human": "Dec 20",
+      "campaign_count": 1,
       "total_reward_count": 0,
       "page_ok": true,
-      "active_rewards": [],
-      "campaigns": [],
+      "active_rewards": [
+        {
+          "name": "Purple Streak Screwdriver",
+          "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f2adcf44-66d8-416c-86b2-cfa314ac3a6b.jpeg",
+          "requirement": "Watch 1h"
+        },
+        {
+          "name": "Purple Streak Wrench",
+          "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/373ace8a-4604-48c3-a21a-21c3eece9f96.jpeg",
+          "requirement": "Watch 2h"
+        },
+        {
+          "name": "Purple Streak Lockpick",
+          "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/064e67dd-3e65-47d5-8d13-52a5a21cd8d3.jpeg",
+          "requirement": "Watch 3h"
+        }
+      ],
+      "campaigns": [
+        {
+          "name": "Galore 1 Purple Toolbox",
+          "owner": "IO Interactive",
+          "dates_text": "Dec 14 – Dec 20",
+          "end_iso": "2026-12-20T12:59:59.999000+00:00",
+          "channels": "All Channels",
+          "description": "Part 1 of the annual Twitch Drops Galore featuring the Purple Toolbox: The Purple Streak Screwdriver, The Purple Streak Wrench, The Purple Streak Lockpick.",
+          "rewards": [],
+          "reward_count": 0
+        }
+      ],
       "url": "https://twitchdrops.app/game/hitman-world-of-assassination"
     },
     {
