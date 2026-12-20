@@ -1,41 +1,46 @@
 {
-  "generated": "2026-12-20T08:32:39.762559+00:00",
+  "generated": "2026-12-20T14:47:45.857219+00:00",
   "items": [
     {
       "game": "HITMAN World of Assassination",
       "slug": "hitman-world-of-assassination",
-      "campaign_image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/8c8e9ac8-dc76-41d8-b5e8-3b8ffedc47ae.png",
+      "campaign_image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/63405ea0-0da9-4fda-91c3-016b0a7f7065.png",
       "account_link_url": "https://account.ioi.dk/",
-      "soonest_end_iso": "2026-12-20T12:59:59.999000+00:00",
-      "end_human": "Dec 20",
+      "soonest_end_iso": "2027-01-03T13:59:59.999000+00:00",
+      "end_human": "Jan 3",
       "campaign_count": 1,
       "total_reward_count": 0,
       "page_ok": true,
       "active_rewards": [
         {
-          "name": "Purple Streak Screwdriver",
-          "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f2adcf44-66d8-416c-86b2-cfa314ac3a6b.jpeg",
+          "name": "The Solstice Suit",
+          "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/732d75c2-cd78-4702-8c52-aa89ab4460f8.jpeg",
           "requirement": "Watch 1h"
         },
         {
-          "name": "Purple Streak Wrench",
-          "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/373ace8a-4604-48c3-a21a-21c3eece9f96.jpeg",
+          "name": "The Purple Streak Duck",
+          "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f660d6be-4047-4f2d-903a-cf15092647b9.png",
           "requirement": "Watch 2h"
         },
         {
-          "name": "Purple Streak Lockpick",
-          "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/064e67dd-3e65-47d5-8d13-52a5a21cd8d3.jpeg",
+          "name": "The Casino M Chip",
+          "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/03f894ce-d334-4236-880e-41f4008e0cd9.png",
           "requirement": "Watch 3h"
+        },
+        {
+          "name": "Purple Streak Baseball",
+          "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/7ca36501-fc10-4a46-84ec-9959d7aac15a.png",
+          "requirement": "Watch 4h"
         }
       ],
       "campaigns": [
         {
-          "name": "Galore 1 Purple Toolbox",
+          "name": "Galore 2 Holidays",
           "owner": "IO Interactive",
-          "dates_text": "Dec 14 – Dec 20",
-          "end_iso": "2026-12-20T12:59:59.999000+00:00",
+          "dates_text": "Starts Dec 21 · ends Jan 3",
+          "end_iso": "2027-01-03T13:59:59.999000+00:00",
           "channels": "All Channels",
-          "description": "Part 1 of the annual Twitch Drops Galore featuring the Purple Toolbox: The Purple Streak Screwdriver, The Purple Streak Wrench, The Purple Streak Lockpick.",
+          "description": "Part 2 of the annual Twitch Drops Galore featuring the Solstice Suit, The Purple Streak Explosive Duck, The &quot;Casino Monarchique&quot; Chip (100.000), The Purple Streak Baseball Bat",
           "rewards": [],
           "reward_count": 0
         }

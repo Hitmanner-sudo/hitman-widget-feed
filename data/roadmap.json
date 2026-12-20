@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T08:32:40.862595+00:00",
-  "count": 5,
+  "generated": "2026-12-20T14:47:47.489914+00:00",
+  "count": 4,
   "roadmaps": [
     {
       "title": "HITMAN - Season of Bawma",
@@ -29,17 +29,6 @@
       "url": "https://ioi.dk/hitman/roadmaps/2026/season-of-bawma",
       "source": "hitmaps",
       "hitmaps_url": "https://www.hitmaps.com/games/hitman2/ambrose-island/shadows-in-the-water"
-    },
-    {
-      "title": "The Serial Killer - Year 6",
-      "kind": "Elusive Target",
-      "section": "Returning Elusive Targets",
-      "start": "2026-12-11",
-      "end": "2026-12-20",
-      "image": "https://cms.ioi.dk/media/u5jj4xoi/website_blogpost_1920_04.jpg?quality=78&hmac=7db7eecea93782a5a051e00bc198acc1c4bc6c6bea46c8daebf9f85788994656",
-      "url": "https://ioi.dk/hitman/roadmaps/2026/season-of-bawma",
-      "source": "hitmaps",
-      "hitmaps_url": "https://www.hitmaps.com/games/hitman2/whittleton-creek/another-life"
     },
     {
       "title": "Arti’s Dead of Winter",
