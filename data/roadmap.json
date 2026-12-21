@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T07:26:20.504506+00:00",
-  "count": 4,
+  "generated": "2026-12-21T17:05:22.300170+00:00",
+  "count": 31,
   "roadmaps": [
     {
       "title": "HITMAN - Season of Bawma",
@@ -49,6 +49,17 @@
       "url": "https://ioi.dk/hitman/roadmaps/2026/season-of-bawma"
     },
     {
+      "title": "ET Galore - 2026",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman3/et-galore.png",
+      "url": "https://www.hitmaps.com/games/hitman/paris/the-showstopper",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman/paris/the-showstopper",
+      "source": "hitmaps"
+    },
+    {
       "title": "Holiday Hoarders",
       "kind": "Event",
       "section": "Returning Events",
@@ -56,6 +67,292 @@
       "end": "2027-01-03",
       "image": "https://cms.ioi.dk/media/snrdawh4/website_blogpost_1920_07-6.jpg?quality=78&hmac=68b8a0bccce591ffbcf1eb9b258566f0585a6664dc947b9015451fad04f182b7",
       "url": "https://ioi.dk/hitman/roadmaps/2026/season-of-bawma"
+    },
+    {
+      "title": "The Appraiser - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman2/actors/elusive-targets/the-appraiser.jpg",
+      "url": "https://www.hitmaps.com/games/hitman2/isle-of-sgail/ark-society",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman2/isle-of-sgail/ark-society",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Ascensionist - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman3/the-ascensionist.jpg",
+      "url": "https://www.hitmaps.com/games/hitman3/dubai/on-top-of-the-world",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman3/dubai/on-top-of-the-world",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Badboy - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman/the-badboy.jpg",
+      "url": "https://www.hitmaps.com/games/hitman/sapienza/the-icon",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman/sapienza/the-icon",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Broker - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman/the-broker.jpg",
+      "url": "https://www.hitmaps.com/games/hitman/paris/the-showstopper",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman/paris/the-showstopper",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Chameleon - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman2/actors/elusive-targets/legacy/the-chameleon.jpg",
+      "url": "https://www.hitmaps.com/games/hitman/colorado/freedom-fighters",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman/colorado/freedom-fighters",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Collector - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman3/the-collector.jpg",
+      "url": "https://www.hitmaps.com/games/hitman3/dartmoor/death-in-the-family",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman3/dartmoor/death-in-the-family",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Deceivers - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman/the-deceivers.jpg",
+      "url": "https://www.hitmaps.com/games/hitman/sapienza/world-of-tomorrow",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman/sapienza/world-of-tomorrow",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Entertainer - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman/the-entertainer.jpg",
+      "url": "https://www.hitmaps.com/games/hitman/marrakesh/a-house-built-on-sand",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman/marrakesh/a-house-built-on-sand",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Ex-Dictator - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman/the-ex-dictator.jpg",
+      "url": "https://www.hitmaps.com/games/hitman/bangkok/club-27",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman/bangkok/club-27",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Fixer - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman/the-fixer.jpg",
+      "url": "https://www.hitmaps.com/games/hitman/marrakesh/a-gilded-cage",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman/marrakesh/a-gilded-cage",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Food Critic - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman/the-food-critic.jpg",
+      "url": "https://www.hitmaps.com/games/hitman/bangkok/club-27",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman/bangkok/club-27",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Forger - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman/the-forger.jpg",
+      "url": "https://www.hitmaps.com/games/hitman/paris/the-showstopper",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman/paris/the-showstopper",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Gunrunner - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman2/actors/elusive-targets/legacy/the-gunrunner.jpg",
+      "url": "https://www.hitmaps.com/games/hitman/marrakesh/a-gilded-cage",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman/marrakesh/a-gilded-cage",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Heartbreaker - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman3/the-heartbreaker.jpg",
+      "url": "https://www.hitmaps.com/games/hitman3/mendoza/the-farewell",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman3/mendoza/the-farewell",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Iconoclast - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman3/the-iconoclast.jpg",
+      "url": "https://www.hitmaps.com/games/hitman3/mendoza/the-farewell",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman3/mendoza/the-farewell",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Liability - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman3/the-liability.jpg",
+      "url": "https://www.hitmaps.com/games/hitman3/berlin/apex-predator",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman3/berlin/apex-predator",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Pharmacist - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman/the-pharmacist.jpg",
+      "url": "https://www.hitmaps.com/games/hitman/paris/the-showstopper",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman/paris/the-showstopper",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Politician - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman2/the-politician.jpg",
+      "url": "https://www.hitmaps.com/games/hitman2/hawkes-bay/nightcall",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman2/hawkes-bay/nightcall",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Procurers - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman3/the-procurers.jpg",
+      "url": "https://www.hitmaps.com/games/hitman3/dartmoor/death-in-the-family",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman3/dartmoor/death-in-the-family",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Rage - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman3/the-rage.jpg",
+      "url": "https://www.hitmaps.com/games/hitman3/chongqing/end-of-an-era",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman3/chongqing/end-of-an-era",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Revolutionary - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman2/actors/elusive-targets/the-revolutionary.jpg",
+      "url": "https://www.hitmaps.com/games/hitman2/santa-fortuna/three-headed-serpent",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman2/santa-fortuna/three-headed-serpent",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Sensation - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman/the-sensation.jpg",
+      "url": "https://www.hitmaps.com/games/hitman/paris/the-showstopper",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman/paris/the-showstopper",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Serial Killer - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman2/actors/elusive-targets/the-serial-killer.jpg",
+      "url": "https://www.hitmaps.com/games/hitman2/whittleton-creek/another-life",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman2/whittleton-creek/another-life",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Stowaway - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman2/the-stowaway.jpg",
+      "url": "https://www.hitmaps.com/games/hitman2/isle-of-sgail/ark-society",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman2/isle-of-sgail/ark-society",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Surgeons - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman/the-surgeons.jpg",
+      "url": "https://www.hitmaps.com/games/hitman/hokkaido/situs-inversus",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman/hokkaido/situs-inversus",
+      "source": "hitmaps"
+    },
+    {
+      "title": "The Warlord - Year 6",
+      "kind": "Elusive Target",
+      "section": "Elusive Targets",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "image": "https://media.hitmaps.com/img/hitman3/actors/elusive-targets/hitman/the-warlord.jpg",
+      "url": "https://www.hitmaps.com/games/hitman/bangkok/club-27",
+      "hitmaps_url": "https://www.hitmaps.com/games/hitman/bangkok/club-27",
+      "source": "hitmaps"
     }
   ]
 }
