@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T22:12:34.151107+00:00",
+  "generated": "2026-12-21T01:19:19.499438+00:00",
   "count": 4,
   "roadmaps": [
     {
@@ -31,6 +31,15 @@
       "hitmaps_url": "https://www.hitmaps.com/games/hitman2/ambrose-island/shadows-in-the-water"
     },
     {
+      "title": "The Serial Killer",
+      "kind": "Elusive Target",
+      "section": "Returning Elusive Targets",
+      "start": "2026-12-11",
+      "end": "2026-12-20",
+      "image": "https://cms.ioi.dk/media/u5jj4xoi/website_blogpost_1920_04.jpg?quality=78&hmac=7db7eecea93782a5a051e00bc198acc1c4bc6c6bea46c8daebf9f85788994656",
+      "url": "https://ioi.dk/hitman/roadmaps/2026/season-of-bawma"
+    },
+    {
       "title": "Arti’s Dead of Winter",
       "kind": "Featured Contracts",
       "section": "Featured Contracts",
@@ -46,15 +55,6 @@
       "start": "2026-12-21",
       "end": "2027-01-03",
       "image": "https://cms.ioi.dk/media/snrdawh4/website_blogpost_1920_07-6.jpg?quality=78&hmac=68b8a0bccce591ffbcf1eb9b258566f0585a6664dc947b9015451fad04f182b7",
-      "url": "https://ioi.dk/hitman/roadmaps/2026/season-of-bawma"
-    },
-    {
-      "title": "Year 6 Galore",
-      "kind": "Elusive Target",
-      "section": "Returning Elusive Targets",
-      "start": "2026-12-21",
-      "end": "2027-01-31",
-      "image": "https://cms.ioi.dk/media/izxo5a0d/website_blogpost_1920_04-1.jpg?quality=78&hmac=8f22613a03170367d9f3f01eb2cbc4792cf92b55d60d66f045913e0d7696d057",
       "url": "https://ioi.dk/hitman/roadmaps/2026/season-of-bawma"
     }
   ]
