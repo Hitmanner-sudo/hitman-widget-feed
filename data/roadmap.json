@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T21:14:15.061295+00:00",
-  "count": 29,
+  "generated": "2026-12-26T01:19:23.152244+00:00",
+  "count": 28,
   "roadmaps": [
     {
       "title": "HITMAN - Season of Bawma",
@@ -19,15 +19,6 @@
     }
   ],
   "events": [
-    {
-      "title": "The Mutiny",
-      "kind": "Premium",
-      "section": "Premium Content",
-      "start": "2026-11-26",
-      "end": "2026-12-24",
-      "image": "https://cms.ioi.dk/media/rhakky3z/website_blogpost_1920_01.jpg?quality=78&hmac=7ffdbf3341f748009a1ae2837c3722eaa4935b30121aa746fe0ed808e6e268ed",
-      "url": "https://ioi.dk/hitman/roadmaps/2026/season-of-bawma"
-    },
     {
       "title": "ET Galore - 2026",
       "kind": "Elusive Target",
